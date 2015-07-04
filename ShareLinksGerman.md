@@ -1,6 +1,8 @@
 # Mehr Informationen zum Teilen von Kommentaren als Links
 ## Um was geht es?
-Kommentare von GCComment lassen sich als Links teilen. Dieses Links lassen sich dann einfach weitergeben und wieder in ein GCComment importieren oder auch ohne GCComment im Browser ansehen.
+Kommentare von GCComment lassen sich als Links teilen. Zum Beispiel mit ![image](https://cloud.githubusercontent.com/assets/5115160/8509068/a0ac5818-228e-11e5-96ca-bc20b5f6a8a2.png) oder ![image](https://cloud.githubusercontent.com/assets/5115160/8509070/d39e8804-228e-11e5-805b-0b348b460992.png).
+
+Dieses Links lassen sich dann einfach weitergeben und wieder in ein GCComment importieren oder auch ohne GCComment im Browser ansehen.
 
 ## Wie sieht so ein Link aus?
 [http://gcc.lukeiam.de#gcc77f77058034820de51e1](http://gcc.lukeiam.de#gcc77f77058034820de51e1)
