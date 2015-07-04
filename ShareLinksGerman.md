@@ -1,10 +1,13 @@
 # Mehr Informationen zum Teilen von Kommentaren als Links
 ## Um was geht es?
-Kommentare von GCComment lassen sich als Links teilen. Dieses Links lassen sich dann einfach weitergeben und wieder in ein GCComment importieren oder auch einfach im Browser ansehen.
+Kommentare von GCComment lassen sich als Links teilen. Dieses Links lassen sich dann einfach weitergeben und wieder in ein GCComment importieren oder auch ohne GCComment im Browser ansehen.
 
-## Wie wird so ein geteilter Kommentar gespeichert?
-Die Kommentare werden zu [GitHubs Gist](https://gist.github.com) Dienst hochgeladen.
-Allerdings wird der Kommentar nicht öffentlich geteilt sondern als anonymer und geheimer Gist abgelegt.
+## Wie sieht so ein Link aus?
+[http://gcc.lukeiam.de#gcc77f77058034820de51e1](http://gcc.lukeiam.de#gcc77f77058034820de51e1)
+
+## Wie wird ein geteilter Kommentar gespeichert?
+Der Kommentar wird zu [GitHubs Gist](https://gist.github.com) Dienst hochgeladen.
+Allerdings wird der Kommentar nicht öffentlich geteilt, sondern als anonymer und geheimer Gist abgelegt.
 GCComment erhält dann eine zufällig generierte ID unter welcher der Gist zu finden ist und generiert daraus einen Link.
 
 Das heißt, der Kommentar kann nur von Personen abgerufen werden, welche den Link oder die darin enthaltene ID kennen.
